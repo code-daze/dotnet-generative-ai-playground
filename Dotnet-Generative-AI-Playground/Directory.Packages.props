@@ -4,5 +4,7 @@
 	</PropertyGroup>
 	<ItemGroup>
 		<PackageVersion Include="Google.GenAI" Version="1.26.1" />
+		<PackageVersion Include="Microsoft.SemanticKernel" Version="1.82.0" />
+		<PackageVersion Include="Microsoft.SemanticKernel.Connectors.Google" Version="1.82.0-alpha" />
 	</ItemGroup>
 </Project>
