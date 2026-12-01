@@ -23,7 +23,7 @@ internal class GoogleGenAI
 
         var client = new Client(apiKey: apiKey);
 
-        Console.WriteLine("My First C# AI Engineering Assistant");
+        Console.WriteLine("My First C# AI Chat Assistant");
         Console.WriteLine("Type 'exit' to quit.");
         Console.WriteLine();
         while (true)
