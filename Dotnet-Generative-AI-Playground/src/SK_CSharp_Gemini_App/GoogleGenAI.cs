@@ -1,4 +1,4 @@
-﻿using Microsoft.SemanticKernel;
+using Microsoft.SemanticKernel;
 
 namespace SK_CSharp_Gemini_App;
 
@@ -50,6 +50,7 @@ internal class GoogleGenAI
                     "Question is too long. Please keep it under 4,000 characters.");
                 continue;
             }
+
 
             var prompt = $"""
                             You are the Enterprise AI Engineering Assistant.
