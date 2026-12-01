@@ -5,5 +5,6 @@
   <Folder Name="/src/">
     <Project Path="src/First_CSharp_AI_App/First_CSharp_AI_App.csproj" />
     <Project Path="src/SK_CSharp_Gemini_App/SK_CSharp_Gemini_App.csproj" Id="9218a973-4464-424b-87ae-8ec04100d2ab" />
+    <Project Path="src/SK_CSharp_MultiModel_App/SK_CSharp_MultiModel_App.csproj" />
   </Folder>
 </Solution>
